@@ -1,0 +1,53 @@
+id_venda,data_venda,id_cliente,id_produto,quantidade,desconto,nome_cliente,cidade,estado,segmento,nome_produto,categoria,preco_unitario,motivo_rejeicao
+13927,2025-10-14,343,1197,15.0,0.13,Cliente 343,Serra,ES,E-commerce,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+6950,2025-05-17,278,1197,5.0,0.21,Cliente 278,Feira de Santana,BA,Corporativo,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+719,2025-11-20,163,1197,14.0,0.08,Cliente 163,Contagem,MG,Varejo,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+2348,2025-04-25,68,1197,3.0,0.2,Cliente 68,Serra,,Atacado,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+2147,2025-10-12,31,1197,4.0,0.01,Cliente 31,Uberlandia,MG,Atacado,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+12754,2025-05-20,223,1197,2.0,0.15,Cliente 223,Sorocaba,SP,Corporativo,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+6328,2025-02-19,417,1197,13.0,0.18,Cliente 417,Caxias do Sul,RS,Atacado,Produto 1197,Eletro,,Preço nulo ou menor/igual a zero
+12252,2025-05-16,238,1178,12.0,0.14,Cliente 238,Londrina,,Varejo,Produto 1178,Informatica,,Preço nulo ou menor/igual a zero
+18522,2025-01-11,160,1178,3.0,0.26,Cliente 160,Recife,PE,E-commerce,Produto 1178,Informatica,,Preço nulo ou menor/igual a zero
+16555,2025-09-19,59,1178,9.0,0.03,Cliente 59,Anapolis,GO,Varejo,Produto 1178,Informatica,,Preço nulo ou menor/igual a zero
+8364,2025-11-19,393,1179,3.0,0.0,Cliente 393,Belo Horizonte,MG,Corporativo,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+6256,2025-04-04,380,1179,7.0,0.0,Cliente 380,Porto Alegre,RS,Corporativo,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+5789,2025-09-15,96,1179,8.0,0.26,Cliente 96,Maringa,PR,Corporativo,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+1706,2025-12-09,366,1179,14.0,0.01,Cliente 366,Goiania,GO,E-commerce,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+19855,2025-01-29,338,1179,9.0,0.08,Cliente 338,Vitoria,ES,Atacado,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+10788,2025-03-18,128,1179,3.0,0.28,Cliente 128,Contagem,MG,Varejo,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+14077,2025-08-01,407,1179,16.0,0.03,Cliente 407,Niteroi,RJ,Atacado,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+17653,2025-12-05,107,1179,18.0,0.04,Cliente 107,Uberlandia,MG,Varejo,Produto 1179,Moveis,,Preço nulo ou menor/igual a zero
+15672,2025-11-25,219,1029,14.0,0.29,Cliente 219,Feira de Santana,BA,Corporativo,Produto 1029,Moveis,,Preço nulo ou menor/igual a zero
+17933,2025-07-26,320,1029,15.0,0.05,Cliente 320,Recife,PE,E-commerce,Produto 1029,Moveis,,Preço nulo ou menor/igual a zero
+13847,2025-03-30,199,1029,2.0,0.05,Cliente 199,Maringa,PR,Varejo,Produto 1029,Moveis,,Preço nulo ou menor/igual a zero
+18266,2025-05-05,60,1029,8.0,0.02,Cliente 60,Curitiba,PR,Varejo,Produto 1029,Moveis,,Preço nulo ou menor/igual a zero
+853,2025-08-26,408,1110,20.0,0.1,Cliente 408,Rio de Janeiro,RJ,Corporativo,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+14462,2025-02-07,353,1110,10.0,0.12,Cliente 353,Serra,ES,Atacado,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+3161,2025-05-31,441,1110,7.0,0.07,Cliente 441,Belo Horizonte,MG,Varejo,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+17974,2025-12-21,257,1110,12.0,0.12,Cliente 257,Anapolis,GO,E-commerce,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+8061,2025-02-09,360,1110,14.0,0.15,Cliente 360,Anapolis,GO,Atacado,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+9101,2025-07-27,433,1110,8.0,0.29,Cliente 433,Campinas,SP,Atacado,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+11041,2025-11-17,450,1110,16.0,0.24,Cliente 450,Londrina,PR,Atacado,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+17063,2025-10-17,497,1110,20.0,0.3,Cliente 497,Florianopolis,SC,Atacado,Produto 1110,Informatica,,Preço nulo ou menor/igual a zero
+1224,2025-12-15,225,1169,20.0,0.13,Cliente 225,Joinville,SC,Corporativo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+11155,2025-09-25,488,1169,18.0,0.14,Cliente 488,Blumenau,SC,Varejo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+13062,2025-07-29,455,1169,20.0,0.27,Cliente 455,Anapolis,GO,Varejo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+14790,2025-03-27,441,1169,8.0,0.1,Cliente 441,Belo Horizonte,MG,Varejo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+6103,2025-11-30,128,1169,16.0,0.03,Cliente 128,Contagem,MG,Varejo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+8929,2025-02-08,10,1169,12.0,0.02,Cliente 10,Joinville,SC,Atacado,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+16350,2025-10-21,400,1169,17.0,0.24,Cliente 400,Olinda,PE,Corporativo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+7525,2025-02-04,425,1169,9.0,0.21,Cliente 425,Florianopolis,SC,Atacado,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+11662,2025-05-04,395,1169,15.0,0.1,Cliente 395,Belo Horizonte,MG,Corporativo,Produto 1169,Acessorios,,Preço nulo ou menor/igual a zero
+2561,2025-01-29,173,1014,17.0,0.11,Cliente 173,Londrina,PR,E-commerce,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+2866,2025-05-06,416,1014,5.0,0.14,Cliente 416,Joinville,SC,Corporativo,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+12633,2025-07-11,317,1014,2.0,0.2,Cliente 317,Feira de Santana,BA,Atacado,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+4071,2025-10-09,320,1014,11.0,0.01,Cliente 320,Recife,PE,E-commerce,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+5128,2025-10-25,50,1014,17.0,0.09,Cliente 50,Porto Alegre,RS,Varejo,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+5263,2025-03-02,406,1014,12.0,0.12,Cliente 406,Olinda,PE,,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+19150,2025-04-03,341,1014,5.0,0.29,Cliente 341,Olinda,PE,Atacado,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+12683,2025-12-21,273,1014,10.0,0.18,Cliente 273,Pelotas,RS,Corporativo,Produto 1014,Eletro,,Preço nulo ou menor/igual a zero
+12278,2025-11-04,363,1151,6.0,0.14,Cliente 363,Rio de Janeiro,RJ,Atacado,Produto 1151,Eletro,,Preço nulo ou menor/igual a zero
+7954,2025-11-26,330,1151,11.0,0.14,Cliente 330,Recife,PE,Corporativo,Produto 1151,Eletro,,Preço nulo ou menor/igual a zero
+11337,2025-07-24,457,1151,14.0,0.1,Cliente 457,,SP,Varejo,Produto 1151,Eletro,,Preço nulo ou menor/igual a zero
+11681,2025-04-07,438,1151,13.0,0.16,Cliente 438,Florianopolis,SC,Corporativo,Produto 1151,Eletro,,Preço nulo ou menor/igual a zero
+15632,2025-12-28,307,1151,14.0,0.19,Cliente 307,Niteroi,RJ,E-commerce,Produto 1151,Eletro,,Preço nulo ou menor/igual a zero

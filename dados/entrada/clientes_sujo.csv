@@ -1,0 +1,526 @@
+id_cliente,nome_cliente,cidade,estado,segmento
+1,Cliente 1,Rio de Janeiro,RJ,Corporativo
+2,Cliente 2,Curitiba,PR,Atacado
+3,Cliente 3,Petropolis,RJ,Varejo
+4,Cliente 4,Serra,,Varejo
+5,Cliente 5,Sao Paulo,SP,Atacado
+6,Cliente 6,Maringa,PR,Varejo
+7,Cliente 7,Goiania,GO,E-commerce
+8,Cliente 8,Londrina,PR,Corporativo
+9,Cliente 9,Campinas,,E-commerce
+10,Cliente 10,Joinville,SC,Atacado
+11,Cliente 11,Londrina,PR,Varejo
+12,Cliente 12,Niteroi,RJ,Varejo
+13,Cliente 13,Joinville,SC,Corporativo
+14,Cliente 14,Sorocaba,SP,
+15,Cliente 15,Salvador,BA,Corporativo
+16,Cliente 16,Serra,ES,Atacado
+17,Cliente 17,Rio de Janeiro,RJ,Atacado
+18,Cliente 18,Porto Alegre,RS,Atacado
+19,Cliente 19,Niteroi,RJ,Corporativo
+20,Cliente 20,Olinda,PE,Atacado
+21,Cliente 21,Joinville,SC,Atacado
+22,Cliente 22,Pelotas,RS,Varejo
+23,Cliente 23,Vitoria,ES,Atacado
+24,Cliente 24,Uberlandia,MG,E-commerce
+25,Cliente 25,,RS,Atacado
+26,Cliente 26,Florianopolis,SC,Atacado
+27,Cliente 27,Santos,SP,E-commerce
+28,Cliente 28,Porto Alegre,RS,Atacado
+29,Cliente 29,Serra,ES,Atacado
+30,Cliente 30,Olinda,PE,E-commerce
+31,Cliente 31,Uberlandia,MG,Atacado
+32,Cliente 32,Maringa,PR,Corporativo
+33,Cliente 33,Serra,ES,E-commerce
+34,Cliente 34,Florianopolis,SC,Atacado
+35,Cliente 35,Anapolis,GO,Varejo
+36,Cliente 36,Sao Paulo,SP,Atacado
+37,Cliente 37,,MG,E-commerce
+38,Cliente 38,Vitoria,ES,E-commerce
+39,Cliente 39,Feira de Santana,BA,Corporativo
+40,Cliente 40,Goiania,GO,Varejo
+41,Cliente 41,Anapolis,GO,Corporativo
+42,Cliente 42,Niteroi,RJ,E-commerce
+43,Cliente 43,Uberlandia,MG,Varejo
+44,Cliente 44,Pelotas,RS,Atacado
+45,Cliente 45,Goiania,GO,Corporativo
+46,Cliente 46,Goiania,GO,Atacado
+47,Cliente 47,Florianopolis,SC,Varejo
+48,Cliente 48,Serra,ES,E-commerce
+49,Cliente 49,Sao Paulo,SP,Corporativo
+50,Cliente 50,Porto Alegre,RS,Varejo
+51,Cliente 51,Maringa,PR,Varejo
+52,Cliente 52,Petropolis,RJ,E-commerce
+53,Cliente 53,Petropolis,RJ,Atacado
+54,Cliente 54,Contagem,MG,E-commerce
+55,Cliente 55,Goiania,GO,Corporativo
+56,Cliente 56,Anapolis,GO,Atacado
+57,Cliente 57,Goiania,GO,Corporativo
+58,Cliente 58,Feira de Santana,BA,E-commerce
+59,Cliente 59,Anapolis,GO,Varejo
+60,Cliente 60,Curitiba,PR,Varejo
+61,Cliente 61,Florianopolis,SC,Atacado
+62,Cliente 62,Vitoria,ES,Varejo
+63,Cliente 63,Petropolis,RJ,Varejo
+64,Cliente 64,Curitiba,PR,Varejo
+65,Cliente 65,Florianopolis,SC,Atacado
+66,Cliente 66,Pelotas,RS,E-commerce
+67,Cliente 67,Maringa,PR,Atacado
+68,Cliente 68,Serra,,Atacado
+69,Cliente 69,Olinda,PE,Atacado
+70,Cliente 70,Rio de Janeiro,RJ,E-commerce
+71,Cliente 71,Joinville,SC,E-commerce
+72,Cliente 72,Recife,PE,Varejo
+73,Cliente 73,Sorocaba,SP,Corporativo
+74,Cliente 74,Rio de Janeiro,RJ,Atacado
+75,Cliente 75,Maringa,PR,E-commerce
+76,Cliente 76,Uberlandia,MG,Atacado
+77,Cliente 77,Caxias do Sul,RS,Atacado
+78,Cliente 78,Niteroi,RJ,Varejo
+79,Cliente 79,Sao Paulo,SP,Varejo
+80,Cliente 80,Curitiba,PR,E-commerce
+81,Cliente 81,Olinda,PE,Atacado
+82,Cliente 82,Salvador,BA,Atacado
+83,Cliente 83,Salvador,BA,E-commerce
+84,Cliente 84,Caxias do Sul,RS,Corporativo
+85,Cliente 85,Feira de Santana,BA,Atacado
+86,Cliente 86,Londrina,PR,Atacado
+87,Cliente 87,Sao Paulo,SP,Corporativo
+88,Cliente 88,Sao Paulo,SP,E-commerce
+89,Cliente 89,Goiania,GO,Varejo
+90,Cliente 90,Goiania,GO,Atacado
+91,Cliente 91,Petropolis,RJ,Varejo
+92,Cliente 92,Londrina,PR,Varejo
+93,Cliente 93,Vitoria,ES,Varejo
+94,Cliente 94,Vitoria,ES,
+95,Cliente 95,Serra,ES,Corporativo
+96,Cliente 96,Maringa,PR,Corporativo
+97,Cliente 97,Londrina,PR,E-commerce
+98,Cliente 98,Contagem,MG,Corporativo
+99,Cliente 99,Olinda,PE,Varejo
+100,Cliente 100,Sorocaba,SP,Varejo
+101,Cliente 101,Petropolis,RJ,Atacado
+102,Cliente 102,Anapolis,GO,Atacado
+103,Cliente 103,Florianopolis,,Atacado
+104,Cliente 104,Joinville,SC,Atacado
+105,Cliente 105,Olinda,PE,Varejo
+106,Cliente 106,,GO,Varejo
+107,Cliente 107,Uberlandia,MG,Varejo
+108,Cliente 108,Petropolis,RJ,Atacado
+109,Cliente 109,Caxias do Sul,RS,Atacado
+110,Cliente 110,Florianopolis,SC,Corporativo
+111,Cliente 111,Anapolis,GO,Corporativo
+112,Cliente 112,Sao Paulo,SP,E-commerce
+113,Cliente 113,Porto Alegre,RS,Varejo
+114,Cliente 114,Florianopolis,SC,Corporativo
+115,Cliente 115,Contagem,MG,E-commerce
+116,Cliente 116,Anapolis,GO,Varejo
+117,Cliente 117,Rio de Janeiro,RJ,Atacado
+118,Cliente 118,Goiania,GO,Corporativo
+119,Cliente 119,Vitoria,ES,E-commerce
+120,Cliente 120,Belo Horizonte,MG,Corporativo
+121,Cliente 121,Florianopolis,SC,Corporativo
+122,Cliente 122,Maringa,PR,Atacado
+123,Cliente 123,Niteroi,RJ,E-commerce
+124,Cliente 124,Vitoria,ES,Atacado
+125,Cliente 125,Belo Horizonte,MG,E-commerce
+126,Cliente 126,Campinas,SP,Corporativo
+127,Cliente 127,Salvador,BA,Corporativo
+128,Cliente 128,Contagem,MG,Varejo
+129,Cliente 129,,BA,E-commerce
+130,Cliente 130,Curitiba,PR,E-commerce
+131,Cliente 131,Joinville,SC,Atacado
+132,Cliente 132,Curitiba,PR,Atacado
+133,Cliente 133,Feira de Santana,BA,Corporativo
+134,Cliente 134,Niteroi,RJ,Corporativo
+135,Cliente 135,Anapolis,GO,Corporativo
+136,Cliente 136,Sao Paulo,SP,Corporativo
+137,Cliente 137,Contagem,MG,Corporativo
+138,Cliente 138,Sao Paulo,SP,
+139,Cliente 139,Blumenau,SC,Corporativo
+140,Cliente 140,Salvador,BA,E-commerce
+141,Cliente 141,Vitoria,ES,Corporativo
+142,Cliente 142,Sorocaba,SP,Varejo
+143,Cliente 143,Goiania,GO,Corporativo
+144,Cliente 144,Salvador,BA,Corporativo
+145,Cliente 145,Serra,ES,Varejo
+146,Cliente 146,Pelotas,RS,Corporativo
+147,Cliente 147,Feira de Santana,BA,E-commerce
+148,Cliente 148,Pelotas,RS,Atacado
+149,Cliente 149,Londrina,PR,E-commerce
+150,Cliente 150,Contagem,MG,Corporativo
+151,Cliente 151,Salvador,BA,Corporativo
+152,Cliente 152,Porto Alegre,RS,E-commerce
+153,Cliente 153,Serra,ES,E-commerce
+154,Cliente 154,Olinda,PE,Atacado
+155,Cliente 155,Anapolis,GO,Atacado
+156,Cliente 156,Niteroi,RJ,Corporativo
+157,Cliente 157,Rio de Janeiro,RJ,Corporativo
+158,Cliente 158,Curitiba,PR,Atacado
+159,Cliente 159,Sao Paulo,SP,Atacado
+160,Cliente 160,Recife,PE,E-commerce
+161,Cliente 161,Salvador,BA,E-commerce
+162,Cliente 162,Olinda,PE,Atacado
+163,Cliente 163,Contagem,MG,Varejo
+164,Cliente 164,Niteroi,RJ,Atacado
+165,Cliente 165,Contagem,MG,
+166,Cliente 166,Campinas,SP,Varejo
+167,Cliente 167,Recife,PE,E-commerce
+168,Cliente 168,Anapolis,GO,E-commerce
+169,Cliente 169,Serra,ES,E-commerce
+170,Cliente 170,Contagem,MG,E-commerce
+171,Cliente 171,Olinda,PE,Atacado
+172,Cliente 172,Pelotas,RS,E-commerce
+173,Cliente 173,Londrina,PR,E-commerce
+174,Cliente 174,Petropolis,RJ,Corporativo
+175,Cliente 175,Londrina,PR,Corporativo
+176,Cliente 176,Blumenau,SC,Varejo
+177,Cliente 177,Belo Horizonte,MG,Atacado
+178,Cliente 178,Salvador,BA,Atacado
+179,Cliente 179,Niteroi,RJ,E-commerce
+180,Cliente 180,Blumenau,SC,E-commerce
+181,Cliente 181,Salvador,BA,Atacado
+182,Cliente 182,Feira de Santana,BA,Varejo
+183,Cliente 183,Serra,ES,E-commerce
+184,Cliente 184,Santos,SP,Corporativo
+185,Cliente 185,Feira de Santana,BA,Atacado
+186,Cliente 186,Recife,PE,Corporativo
+187,Cliente 187,Feira de Santana,BA,Varejo
+188,Cliente 188,Feira de Santana,BA,E-commerce
+189,Cliente 189,Uberlandia,MG,Atacado
+190,Cliente 190,Vitoria,ES,E-commerce
+191,Cliente 191,Vitoria,ES,Varejo
+192,Cliente 192,Salvador,BA,E-commerce
+193,Cliente 193,Belo Horizonte,MG,Corporativo
+194,Cliente 194,Feira de Santana,BA,Atacado
+195,Cliente 195,Olinda,PE,Corporativo
+196,Cliente 196,Feira de Santana,BA,E-commerce
+197,Cliente 197,Porto Alegre,RS,E-commerce
+198,Cliente 198,Sao Paulo,SP,Corporativo
+199,Cliente 199,Maringa,PR,Varejo
+200,Cliente 200,Sao Paulo,SP,Atacado
+201,Cliente 201,Curitiba,PR,Atacado
+202,Cliente 202,Curitiba,PR,E-commerce
+203,Cliente 203,Petropolis,RJ,Atacado
+204,Cliente 204,Olinda,PE,Corporativo
+205,Cliente 205,Contagem,MG,Varejo
+206,Cliente 206,Uberlandia,MG,Varejo
+207,Cliente 207,Vitoria,,Corporativo
+208,Cliente 208,Serra,ES,
+209,Cliente 209,Curitiba,PR,Atacado
+210,Cliente 210,Petropolis,RJ,Corporativo
+211,Cliente 211,Vitoria,ES,Varejo
+212,Cliente 212,Blumenau,SC,E-commerce
+213,Cliente 213,Florianopolis,SC,Corporativo
+214,Cliente 214,Sorocaba,SP,E-commerce
+215,Cliente 215,Niteroi,RJ,Corporativo
+216,Cliente 216,Recife,PE,E-commerce
+217,Cliente 217,Contagem,MG,Corporativo
+218,Cliente 218,Serra,ES,E-commerce
+219,Cliente 219,Feira de Santana,BA,Corporativo
+220,Cliente 220,Curitiba,PR,Corporativo
+221,Cliente 221,Recife,PE,E-commerce
+222,Cliente 222,Serra,ES,Corporativo
+223,Cliente 223,Sorocaba,SP,Corporativo
+224,Cliente 224,Uberlandia,MG,Atacado
+225,Cliente 225,Joinville,SC,Corporativo
+226,Cliente 226,,RS,Corporativo
+227,Cliente 227,Goiania,GO,Atacado
+228,Cliente 228,Rio de Janeiro,RJ,E-commerce
+229,Cliente 229,Recife,PE,E-commerce
+230,Cliente 230,Olinda,PE,Varejo
+231,Cliente 231,Niteroi,RJ,Atacado
+232,Cliente 232,Salvador,BA,Corporativo
+233,Cliente 233,Serra,ES,E-commerce
+234,Cliente 234,Anapolis,GO,E-commerce
+235,Cliente 235,Anapolis,GO,Corporativo
+236,Cliente 236,Olinda,PE,Corporativo
+237,Cliente 237,Porto Alegre,RS,Varejo
+238,Cliente 238,Londrina,,Varejo
+239,Cliente 239,,GO,Atacado
+240,Cliente 240,Maringa,PR,E-commerce
+241,Cliente 241,Pelotas,RS,
+242,Cliente 242,Rio de Janeiro,RJ,Corporativo
+243,Cliente 243,Londrina,PR,
+244,Cliente 244,Porto Alegre,RS,Atacado
+245,Cliente 245,Porto Alegre,RS,Varejo
+246,Cliente 246,Anapolis,GO,Atacado
+247,Cliente 247,Recife,PE,Varejo
+248,Cliente 248,Serra,ES,E-commerce
+249,Cliente 249,Olinda,PE,Corporativo
+250,Cliente 250,Belo Horizonte,MG,Corporativo
+251,Cliente 251,Recife,PE,Varejo
+252,Cliente 252,Feira de Santana,BA,Varejo
+253,Cliente 253,Vitoria,ES,Atacado
+254,Cliente 254,Contagem,MG,Corporativo
+255,Cliente 255,Rio de Janeiro,RJ,Varejo
+256,Cliente 256,Anapolis,GO,Atacado
+257,Cliente 257,Anapolis,GO,E-commerce
+258,Cliente 258,Olinda,PE,E-commerce
+259,Cliente 259,Pelotas,RS,Varejo
+260,Cliente 260,Vitoria,ES,Atacado
+261,Cliente 261,Londrina,PR,Varejo
+262,Cliente 262,Belo Horizonte,MG,Atacado
+263,Cliente 263,Goiania,GO,Atacado
+264,Cliente 264,Sorocaba,SP,E-commerce
+265,Cliente 265,Serra,ES,Corporativo
+266,Cliente 266,Campinas,,Corporativo
+267,Cliente 267,Pelotas,RS,E-commerce
+268,Cliente 268,Petropolis,RJ,Atacado
+269,Cliente 269,Pelotas,RS,Atacado
+270,Cliente 270,Salvador,BA,Atacado
+271,Cliente 271,Uberlandia,MG,Atacado
+272,Cliente 272,Rio de Janeiro,RJ,Atacado
+273,Cliente 273,Pelotas,RS,Corporativo
+274,Cliente 274,Recife,PE,E-commerce
+275,Cliente 275,Pelotas,RS,E-commerce
+276,Cliente 276,Pelotas,,E-commerce
+277,Cliente 277,Recife,PE,Varejo
+278,Cliente 278,Feira de Santana,BA,Corporativo
+279,Cliente 279,Sao Paulo,SP,Atacado
+280,Cliente 280,Vitoria,ES,Corporativo
+281,Cliente 281,Vitoria,ES,Atacado
+282,Cliente 282,Olinda,PE,Corporativo
+283,Cliente 283,Contagem,MG,E-commerce
+284,Cliente 284,Recife,PE,E-commerce
+285,Cliente 285,Joinville,SC,Corporativo
+286,Cliente 286,Blumenau,SC,Varejo
+287,Cliente 287,Uberlandia,MG,E-commerce
+288,Cliente 288,Olinda,PE,E-commerce
+289,Cliente 289,Goiania,GO,E-commerce
+290,Cliente 290,Niteroi,RJ,Corporativo
+291,Cliente 291,Florianopolis,SC,E-commerce
+292,Cliente 292,Goiania,GO,E-commerce
+293,Cliente 293,Salvador,BA,Atacado
+294,Cliente 294,Anapolis,GO,E-commerce
+295,Cliente 295,Recife,PE,Atacado
+296,Cliente 296,Pelotas,RS,Atacado
+297,Cliente 297,Caxias do Sul,RS,E-commerce
+298,Cliente 298,Rio de Janeiro,RJ,Atacado
+299,Cliente 299,Uberlandia,MG,Varejo
+300,Cliente 300,Anapolis,GO,Varejo
+301,Cliente 301,Curitiba,PR,
+302,Cliente 302,Petropolis,RJ,Atacado
+303,Cliente 303,,PE,Corporativo
+304,Cliente 304,Feira de Santana,BA,E-commerce
+305,Cliente 305,Londrina,PR,Atacado
+306,Cliente 306,Salvador,BA,Atacado
+307,Cliente 307,Niteroi,RJ,E-commerce
+308,Cliente 308,Blumenau,SC,Corporativo
+309,Cliente 309,Santos,SP,Corporativo
+310,Cliente 310,Serra,ES,Atacado
+311,Cliente 311,Olinda,PE,Corporativo
+312,Cliente 312,Blumenau,SC,E-commerce
+313,Cliente 313,Olinda,PE,Atacado
+314,Cliente 314,Maringa,PR,
+315,Cliente 315,Londrina,PR,Varejo
+316,Cliente 316,Blumenau,SC,E-commerce
+317,Cliente 317,Feira de Santana,BA,Atacado
+318,Cliente 318,Recife,PE,Atacado
+319,Cliente 319,Anapolis,GO,Varejo
+320,Cliente 320,Recife,PE,E-commerce
+321,Cliente 321,Campinas,SP,E-commerce
+322,Cliente 322,Belo Horizonte,MG,E-commerce
+323,Cliente 323,Caxias do Sul,RS,E-commerce
+324,Cliente 324,Niteroi,RJ,E-commerce
+325,Cliente 325,Blumenau,SC,E-commerce
+326,Cliente 326,Goiania,GO,Varejo
+327,Cliente 327,Maringa,PR,Corporativo
+328,Cliente 328,Maringa,PR,Varejo
+329,Cliente 329,Salvador,BA,Varejo
+330,Cliente 330,Recife,PE,Corporativo
+331,Cliente 331,Sao Paulo,SP,Corporativo
+332,Cliente 332,Santos,SP,Corporativo
+333,Cliente 333,Joinville,SC,Atacado
+334,Cliente 334,Maringa,PR,E-commerce
+335,Cliente 335,Vitoria,ES,Atacado
+336,Cliente 336,Belo Horizonte,MG,E-commerce
+337,Cliente 337,Vitoria,,E-commerce
+338,Cliente 338,Vitoria,ES,Atacado
+339,Cliente 339,Olinda,PE,E-commerce
+340,Cliente 340,Pelotas,RS,Varejo
+341,Cliente 341,Olinda,PE,Atacado
+342,Cliente 342,Niteroi,RJ,Corporativo
+343,Cliente 343,Serra,ES,E-commerce
+344,Cliente 344,Caxias do Sul,RS,Corporativo
+345,Cliente 345,Londrina,PR,E-commerce
+346,Cliente 346,Rio de Janeiro,,E-commerce
+347,Cliente 347,Serra,ES,Corporativo
+348,Cliente 348,Porto Alegre,RS,E-commerce
+349,Cliente 349,Porto Alegre,RS,Varejo
+350,Cliente 350,Serra,ES,Corporativo
+351,Cliente 351,Maringa,PR,Corporativo
+352,Cliente 352,Maringa,PR,Atacado
+353,Cliente 353,Serra,ES,Atacado
+354,Cliente 354,Petropolis,RJ,Varejo
+355,Cliente 355,,RS,Varejo
+356,Cliente 356,Serra,ES,Atacado
+357,Cliente 357,Niteroi,RJ,Corporativo
+358,Cliente 358,Salvador,BA,Atacado
+359,Cliente 359,Contagem,MG,Corporativo
+360,Cliente 360,Anapolis,GO,Atacado
+361,Cliente 361,Caxias do Sul,RS,Corporativo
+362,Cliente 362,Florianopolis,SC,E-commerce
+363,Cliente 363,Rio de Janeiro,RJ,Atacado
+364,Cliente 364,Feira de Santana,,Varejo
+365,Cliente 365,Salvador,BA,Corporativo
+366,Cliente 366,Goiania,GO,E-commerce
+367,Cliente 367,Blumenau,SC,Corporativo
+368,Cliente 368,Serra,ES,Corporativo
+369,Cliente 369,Petropolis,RJ,Atacado
+370,Cliente 370,Recife,PE,Corporativo
+371,Cliente 371,Vitoria,ES,Varejo
+372,Cliente 372,Olinda,PE,E-commerce
+373,Cliente 373,Rio de Janeiro,RJ,Varejo
+374,Cliente 374,Santos,SP,E-commerce
+375,Cliente 375,Rio de Janeiro,RJ,Atacado
+376,Cliente 376,Goiania,GO,E-commerce
+377,Cliente 377,Olinda,PE,E-commerce
+378,Cliente 378,Vitoria,ES,E-commerce
+379,Cliente 379,Niteroi,,E-commerce
+380,Cliente 380,Porto Alegre,RS,Corporativo
+381,Cliente 381,Londrina,PR,E-commerce
+382,Cliente 382,,PR,Varejo
+383,Cliente 383,Blumenau,SC,Corporativo
+384,Cliente 384,Sorocaba,SP,Corporativo
+385,Cliente 385,Curitiba,PR,E-commerce
+386,Cliente 386,Petropolis,RJ,Atacado
+387,Cliente 387,Vitoria,ES,Varejo
+388,Cliente 388,Florianopolis,SC,Atacado
+389,Cliente 389,,ES,Varejo
+390,Cliente 390,Goiania,GO,Atacado
+391,Cliente 391,Londrina,PR,Atacado
+392,Cliente 392,Vitoria,ES,Corporativo
+393,Cliente 393,Belo Horizonte,MG,Corporativo
+394,Cliente 394,Belo Horizonte,MG,Varejo
+395,Cliente 395,Belo Horizonte,MG,Corporativo
+396,Cliente 396,Maringa,PR,Corporativo
+397,Cliente 397,Campinas,SP,Corporativo
+398,Cliente 398,Campinas,SP,E-commerce
+399,Cliente 399,Goiania,GO,Varejo
+400,Cliente 400,Olinda,PE,Corporativo
+401,Cliente 401,Goiania,GO,E-commerce
+402,Cliente 402,Goiania,GO,Varejo
+403,Cliente 403,Anapolis,GO,E-commerce
+404,Cliente 404,Sao Paulo,SP,E-commerce
+405,Cliente 405,Feira de Santana,BA,Varejo
+406,Cliente 406,Olinda,PE,
+407,Cliente 407,Niteroi,RJ,Atacado
+408,Cliente 408,Rio de Janeiro,RJ,Corporativo
+409,Cliente 409,Serra,ES,E-commerce
+410,Cliente 410,Serra,ES,E-commerce
+411,Cliente 411,Anapolis,GO,Varejo
+412,Cliente 412,Petropolis,RJ,Atacado
+413,Cliente 413,Feira de Santana,BA,Atacado
+414,Cliente 414,Feira de Santana,BA,E-commerce
+415,Cliente 415,Feira de Santana,BA,Varejo
+416,Cliente 416,Joinville,SC,Corporativo
+417,Cliente 417,Caxias do Sul,RS,Atacado
+418,Cliente 418,,PE,Varejo
+419,Cliente 419,Rio de Janeiro,RJ,E-commerce
+420,Cliente 420,Petropolis,RJ,Corporativo
+421,Cliente 421,Contagem,MG,Varejo
+422,Cliente 422,Serra,ES,Varejo
+423,Cliente 423,Feira de Santana,BA,E-commerce
+424,Cliente 424,Santos,SP,Corporativo
+425,Cliente 425,Florianopolis,SC,Atacado
+426,Cliente 426,Contagem,MG,E-commerce
+427,Cliente 427,Curitiba,PR,Corporativo
+428,Cliente 428,Anapolis,GO,Varejo
+429,Cliente 429,Pelotas,RS,
+430,Cliente 430,Salvador,BA,Corporativo
+431,Cliente 431,Campinas,SP,Corporativo
+432,Cliente 432,Caxias do Sul,RS,Corporativo
+433,Cliente 433,Campinas,SP,Atacado
+434,Cliente 434,Serra,ES,Varejo
+435,Cliente 435,Contagem,MG,Varejo
+436,Cliente 436,Petropolis,RJ,Atacado
+437,Cliente 437,Feira de Santana,BA,E-commerce
+438,Cliente 438,Florianopolis,SC,Corporativo
+439,Cliente 439,Pelotas,RS,Corporativo
+440,Cliente 440,Vitoria,ES,
+441,Cliente 441,Belo Horizonte,MG,Varejo
+442,Cliente 442,Niteroi,RJ,E-commerce
+443,Cliente 443,Feira de Santana,BA,E-commerce
+444,Cliente 444,Feira de Santana,BA,Atacado
+445,Cliente 445,Goiania,GO,Corporativo
+446,Cliente 446,Salvador,BA,Corporativo
+447,Cliente 447,Serra,ES,Corporativo
+448,Cliente 448,Campinas,SP,E-commerce
+449,Cliente 449,Vitoria,ES,Varejo
+450,Cliente 450,Londrina,PR,Atacado
+451,Cliente 451,Uberlandia,MG,Corporativo
+452,Cliente 452,Florianopolis,SC,Varejo
+453,Cliente 453,Olinda,PE,Atacado
+454,Cliente 454,Uberlandia,MG,
+455,Cliente 455,Anapolis,GO,Varejo
+456,Cliente 456,Salvador,BA,E-commerce
+457,Cliente 457,,SP,Varejo
+458,Cliente 458,Blumenau,SC,
+459,Cliente 459,Serra,ES,E-commerce
+460,Cliente 460,Porto Alegre,RS,E-commerce
+461,Cliente 461,Santos,SP,Atacado
+462,Cliente 462,Serra,ES,Corporativo
+463,Cliente 463,Niteroi,RJ,Varejo
+464,Cliente 464,Londrina,,E-commerce
+465,Cliente 465,Goiania,GO,E-commerce
+466,Cliente 466,Pelotas,RS,Corporativo
+467,Cliente 467,Londrina,PR,Atacado
+468,Cliente 468,Petropolis,RJ,Varejo
+469,Cliente 469,Goiania,GO,
+470,Cliente 470,Blumenau,SC,Atacado
+471,Cliente 471,Curitiba,PR,Atacado
+472,Cliente 472,Porto Alegre,RS,Atacado
+473,Cliente 473,Vitoria,ES,Varejo
+474,Cliente 474,Contagem,MG,E-commerce
+475,Cliente 475,Olinda,PE,Corporativo
+476,Cliente 476,Florianopolis,SC,E-commerce
+477,Cliente 477,Niteroi,RJ,E-commerce
+478,Cliente 478,Caxias do Sul,RS,Varejo
+479,Cliente 479,,SC,Varejo
+480,Cliente 480,Caxias do Sul,,E-commerce
+481,Cliente 481,Sao Paulo,SP,Corporativo
+482,Cliente 482,Porto Alegre,RS,Varejo
+483,Cliente 483,Serra,ES,E-commerce
+484,Cliente 484,Vitoria,ES,E-commerce
+485,Cliente 485,Vitoria,ES,Corporativo
+486,Cliente 486,,ES,Atacado
+487,Cliente 487,Sorocaba,SP,Varejo
+488,Cliente 488,Blumenau,SC,Varejo
+489,Cliente 489,Goiania,GO,Varejo
+490,Cliente 490,Maringa,,E-commerce
+491,Cliente 491,Recife,PE,Corporativo
+492,Cliente 492,Joinville,SC,E-commerce
+493,Cliente 493,,BA,Varejo
+494,Cliente 494,Florianopolis,SC,Corporativo
+495,Cliente 495,Petropolis,RJ,E-commerce
+496,Cliente 496,Caxias do Sul,RS,Atacado
+497,Cliente 497,Florianopolis,SC,Atacado
+498,Cliente 498,Joinville,SC,E-commerce
+499,Cliente 499,Contagem,MG,Varejo
+500,Cliente 500,Pelotas,RS,E-commerce
+152,Cliente 152,Porto Alegre,RS,E-commerce
+425,Cliente 425,Florianopolis,SC,Atacado
+155,Cliente 155,Anapolis,GO,Atacado
+191,Cliente 191,Vitoria,ES,Varejo
+132,Cliente 132,Curitiba,PR,Atacado
+311,Cliente 311,Olinda,PE,Corporativo
+267,Cliente 267,Pelotas,RS,E-commerce
+496,Cliente 496,Caxias do Sul,RS,Atacado
+158,Cliente 158,Curitiba,PR,Atacado
+283,Cliente 283,Contagem,MG,E-commerce
+453,Cliente 453,Olinda,PE,Atacado
+153,Cliente 153,Serra,ES,E-commerce
+165,Cliente 165,Contagem,MG,
+220,Cliente 220,Curitiba,PR,Corporativo
+352,Cliente 352,Maringa,PR,Atacado
+434,Cliente 434,Serra,ES,Varejo
+44,Cliente 44,Pelotas,RS,Atacado
+48,Cliente 48,Serra,ES,E-commerce
+468,Cliente 468,Petropolis,RJ,Varejo
+209,Cliente 209,Curitiba,PR,Atacado
+399,Cliente 399,Goiania,GO,Varejo
+438,Cliente 438,Florianopolis,SC,Corporativo
+475,Cliente 475,Olinda,PE,Corporativo
+237,Cliente 237,Porto Alegre,RS,Varejo
+369,Cliente 369,Petropolis,RJ,Atacado
